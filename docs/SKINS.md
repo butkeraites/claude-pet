@@ -40,19 +40,40 @@ Campos do `skin.json`:
   `arte/`…) para uma skin não redistribuível; o lint acusa uma dentro de
   `skins/`. Fora do repositório, qualquer lugar.
 
-## Os dois Zecas
+## Skins do Zeca
 
-O Zeca tem duas artes, e as duas podem ficar instaladas ao mesmo tempo:
+As skins podem ficar instaladas ao mesmo tempo.
 
 | Skin | Arte | Onde | Licença |
 |---|---|---|---|
 | `zeca-livre-escuro` | o Zeca original com o anel de 1 px por fora, para tema escuro | `skins/` (no git) | CC0 1.0 |
 | `zeca-livre` | o Zeca original, para tema claro | `skins/` (no git) | CC0 1.0 |
+| `zeca-tum-tum` | [coração de chapéu de palha, com pulso duplo e soneca](img/zeca-tum-tum.gif) | `skins/` (no git) | CC0 1.0 |
 | `zeca` | o Zeca feito do pack *Cute Parrots!* | `skins-locais/` (fora do git) | a do pack: não pode ser redistribuído |
 | `zeca-contorno` | o mesmo, com contorno creme | `skins-locais/` (fora do git) | a do pack |
 
 Quem aparece é o `aparencia.skin` do `config/bichinho.toml` (sem a chave, o
 `zeca`), e cada uma precisa da própria aprovação (decisões 0026 e 0066).
+
+### Usar o Tum-Tum
+
+No macOS instalado pelo pacote de release, copie a pasta da skin para o
+diretório de skins do aplicativo. A partir da raiz do repositório:
+
+```sh
+dados="$HOME/Library/Application Support/bichinho"
+cp -R skins/zeca-tum-tum "$dados/skins-fonte/"
+cargo xtask contato skins/zeca-tum-tum --copia tmp/previa-zeca-m2
+open tmp/previa-zeca-m2/contato-zeca-tum-tum.png
+```
+
+Depois de conferir a arte, ajuste a chave `skin = "zeca-tum-tum"` na seção
+`[aparencia]` de `$dados/bichinho.toml` e rode `bin/pet skin-aprovar zeca-tum-tum`.
+
+No Docker, `bin/pet subir` já inclui a pasta `skins/` na imagem. Gere a mesma
+folha de contato, confira a arte e use o config do repositório
+(`config/bichinho.toml`) e o mesmo comando de aprovação.
+
 
 ## O Zeca original (arte livre, CC0)
 

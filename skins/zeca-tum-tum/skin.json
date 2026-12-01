@@ -1,0 +1,100 @@
+{
+  "formato": 1,
+  "id": "zeca-tum-tum",
+  "nome": "Zeca Tum-Tum",
+  "autor": "projeto bichinho",
+  "licenca": "CC0-1.0",
+  "redistribuivel": true,
+  "fonte": "arte/zeca-tum-tum/gerar.py",
+  "folha": "sheet.png",
+  "dados": "sheet.json",
+  "celula": [
+    48,
+    48
+  ],
+  "pe": [
+    24,
+    46
+  ],
+  "corpo_px": 35,
+  "toque": [
+    7,
+    11,
+    35,
+    35
+  ],
+  "escala_padrao": 3,
+  "estados": {
+    "idle": [
+      "idle"
+    ],
+    "working": [
+      "working"
+    ],
+    "thinking": [
+      "thinking"
+    ],
+    "alert": [
+      "alert"
+    ],
+    "waiting": [
+      "waiting"
+    ],
+    "nod": [
+      "nod"
+    ],
+    "wave": [
+      "wave"
+    ],
+    "ready": [
+      "ready"
+    ],
+    "done_small": [
+      "done_small"
+    ],
+    "done_medium": [
+      "done_medium"
+    ],
+    "done_big": [
+      "done_big"
+    ],
+    "error": [
+      "error"
+    ],
+    "yawn": [
+      "yawn"
+    ],
+    "sleep": [
+      "sleep"
+    ],
+    "wake": [
+      "wake"
+    ],
+    "perched": [
+      "perched"
+    ],
+    "dangle": [
+      "dangle"
+    ],
+    "land": [
+      "land"
+    ],
+    "giggle": [
+      "giggle"
+    ],
+    "hello": [
+      "wave"
+    ],
+    "bye": [
+      "wave"
+    ]
+  },
+  "chao": [
+    "idle",
+    "working",
+    "thinking",
+    "waiting",
+    "sleep",
+    "perched"
+  ]
+}

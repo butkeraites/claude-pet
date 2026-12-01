@@ -79,7 +79,7 @@ Zeca is just the default — his art is **CC0** (public domain), so you can do a
 
 A skin is just a **sprite sheet + a small `skin.json`** that maps animations to states (`idle`, `done_small`, `calling`, …). The blue and fire Zecas above are palette swaps of the original sheet, made by a tiny, reproducible script ([`arte/zeca-livre/recolorir.py`](arte/zeca-livre/recolorir.py)) — so even a recolor is a one-liner. Bring a whole new sprite sheet and you've got your own creature.
 
-See [docs/SKINS.md](docs/SKINS.md) for the format. Making custom sprites dead-simple — and a gallery to share them — is an active goal; contributions very welcome.
+For a different silhouette, [Zeca Tum-Tum](docs/img/zeca-tum-tum.gif) is a strawberry-red heart whose straw hat lands a beat after his feet. See [docs/SKINS.md](docs/SKINS.md) for the format. Making custom sprites dead-simple — and a gallery to share them — is an active goal; contributions very welcome.
 
 ## How it works
 
