@@ -1,0 +1,13 @@
+# Mantém os SHAs das actions em dia (decisão 0131): o Dependabot troca o SHA e o
+# comentário de versão juntos.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]

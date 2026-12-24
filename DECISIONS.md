@@ -5709,3 +5709,13 @@ na troca de arte do "olhar em volta" (decisão 0127); pôr `skins-fonte` +
 (pré-conserto) precisam do `PET_SKINS` acrescentado à mão; novas instalações já
 vêm certas. Os CIs `linux-instalar`/`windows-instalar` seguem verdes (a cópia
 aprovada em /state mantém `tela: ativa`).
+
+## 0131 — GitHub Actions fixadas por SHA, atualizadas pelo Dependabot (2026-12-23)
+
+Uma tag de action (`@v4`) pode ser movida para outro código, e o `release.yml`
+roda com `contents: write` e, com o SignPath ligado, com o
+`SIGNPATH_API_TOKEN`. Aprovado pelo Renan: todo `uses:` externo aponta o SHA do
+commit, com a versão no comentário (`uses: dono/acao@<sha> # vX.Y.Z`). O
+`.github/dependabot.yml` propõe as atualizações (semanal, 7 dias de espera,
+agrupadas). Os alertas de vulnerabilidade do Dependabot não disparam para
+action fixada em SHA: só os PRs de versão.
